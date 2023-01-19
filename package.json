@@ -18,6 +18,6 @@
   "homepage": "https://github.com/kugaorg/kugaorgtestrepo#readme",
   "dependencies": {
     "gulp-minify-css": "^1.2.4",
-    "minimatch": "^2.0.5"
+    "minimatch": "^6.1.5"
   }
 }
